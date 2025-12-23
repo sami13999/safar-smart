@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "965506926148",
+    "project_id": "safarsmart-db424",
+    "storage_bucket": "safarsmart-db424.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:965506926148:android:97d8cb523c008501fdde11",
+        "android_client_info": {
+          "package_name": "com.anonymous.safarsmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTFBsjYwf3JdofFgRw-AXIRGa3W4_PAbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
